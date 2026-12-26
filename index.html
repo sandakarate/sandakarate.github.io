@@ -764,7 +764,7 @@
         <a href="#details" class="btn-outline">参加方法を見る</a>
       </div>
       <p class="hero-next" id="next-practice">次回練習予定：毎週土曜 19:00〜21:00</p>
-      <p class="hero-next-note">※施設の都合で休止の場合は、お知らせ欄とブログでご案内します</p>
+      <p class="hero-next-note" id="next-practice-note">※施設の都合で休止の場合は、お知らせ欄とブログでご案内します</p>
     </div>
   </section>
 
@@ -1447,8 +1447,22 @@ function loadBlogPosts(posts) {
     var add = (6 - next.getDay() + 7) % 7; // 次の土曜まで
     if (add === 0 && now.getHours() >= 21) add = 7; // 土曜21時以降は来週
     next.setDate(next.getDate() + add);
+    // 年末年始など、練習がお休みの土曜日は飛ばす
+    var skipDates = ['2027-01-02'];
+    function dateKey(d) {
+      return d.getFullYear() + '-' + ('0' + (d.getMonth() + 1)).slice(-2) + '-' + ('0' + d.getDate()).slice(-2);
+    }
+    while (skipDates.indexOf(dateKey(next)) !== -1) {
+      next.setDate(next.getDate() + 7);
+      add += 7;
+    }
     var label = add === 0 ? '本日' : '次回練習予定';
     el.textContent = label + '：' + (next.getMonth() + 1) + '月' + next.getDate() + '日（土）19:00〜21:00';
+    // 年末年始の案内（1月9日の練習終了まで表示）
+    var note = document.getElementById('next-practice-note');
+    if (note && now < new Date(2027, 0, 9, 21)) {
+      note.textContent = '※12月26日が年内最後の練習です。1月2日はお休みで、年始は1月9日からです';
+    }
   })();
 
   document.querySelectorAll('.detail-card, .faq-item, .av-card, .access-row').forEach(el => {
