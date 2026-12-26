@@ -581,10 +581,29 @@
       background: white;
     }
     .cf-input, .cf-select { height: 3.25rem; line-height: 1.5; }
-    .cf-input[type="date"] {
+    .cf-date-wrap {
+      width: 100%;
+      height: 3.25rem;
+      border: 2px solid var(--border);
+      border-radius: 10px;
+      background: var(--cream);
+      box-sizing: border-box;
+      transition: border-color 0.2s;
+      overflow: hidden;
+    }
+    .cf-date-wrap:focus-within { border-color: var(--red); background: white; }
+    .cf-date-wrap .cf-input[type="date"] {
       -webkit-appearance: none;
       appearance: none;
       display: block;
+      width: 100%;
+      min-width: 0;
+      max-width: 100%;
+      height: 100%;
+      margin: 0;
+      border: none;
+      border-radius: 0;
+      background: transparent;
       text-align: left;
     }
     .cf-input[type="date"]::-webkit-date-and-time-value { text-align: left; }
@@ -1069,7 +1088,7 @@
         </div>
         <div class="cf-row">
           <label class="cf-label" for="cf-date">希望日（任意）</label>
-          <input type="date" id="cf-date" name="希望日" class="cf-input">
+          <div class="cf-date-wrap"><input type="date" id="cf-date" name="希望日" class="cf-input"></div>
         </div>
         <div class="cf-row">
           <label class="cf-label" for="cf-experience">空手・格闘技の経験（任意）</label>
