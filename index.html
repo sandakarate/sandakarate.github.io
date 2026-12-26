@@ -580,6 +580,14 @@
       border-color: var(--red);
       background: white;
     }
+    .cf-input, .cf-select { height: 3.25rem; line-height: 1.5; }
+    .cf-input[type="date"] {
+      -webkit-appearance: none;
+      appearance: none;
+      display: block;
+      text-align: left;
+    }
+    .cf-input[type="date"]::-webkit-date-and-time-value { text-align: left; }
     .cf-textarea { resize: vertical; min-height: 120px; }
     .cf-radio-group { display: flex; gap: 1rem; flex-wrap: wrap; margin-top: 0.25rem; }
     .cf-radio {
