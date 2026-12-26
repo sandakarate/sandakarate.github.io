@@ -8,6 +8,7 @@
   <meta name="keywords" content="空手,格闘技,武道,護身術,組手,フルコンタクト,空手サークル,三田市,神戸市北区,三木市,宝塚市,猪名川町,高槻市,西宮市,川西市,兵庫県,武道,格闘技,初心者,空手教室,護身術,ダイエット,運動不足,スポーツサークル,武道サークル">
   <meta name="robots" content="index, follow">
   <meta name="author" content="三田空手サークル">
+  <link rel="canonical" href="https://sandakarate.github.io/">
 
   <!-- Google Analytics (GA4) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-D9EXRQWC97"></script>
@@ -22,11 +23,13 @@
   <meta property="og:title" content="三田空手サークル｜兵庫県三田市">
   <meta property="og:description" content="初心者・未経験者大歓迎！毎週土曜19時〜21時、参加費300円／回。三田市・神戸市北区・三木市・宝塚市・猪名川町・高槻市・西宮市・川西市近辺の方もぜひ。">
   <meta property="og:image" content="https://sandakarate.github.io/img01.webp">
-  <meta property="og:image:width" content="954">
-  <meta property="og:image:height" content="1270">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="900">
   <meta property="og:type" content="website">
+  <meta property="og:url" content="https://sandakarate.github.io/">
+  <meta property="og:site_name" content="三田空手サークル">
   <meta property="og:locale" content="ja_JP">
-  <meta name="twitter:card" content="summary">
+  <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="三田空手サークル｜兵庫県三田市">
   <meta name="twitter:image" content="https://sandakarate.github.io/img01.webp">
   <meta name="twitter:description" content="初心者・未経験者大歓迎！毎週土曜19時〜21時、参加費300円／回。三田市・三木市・西宮市近辺の方もぜひ。">
@@ -50,6 +53,71 @@
     "priceRange": "300円/回",
     "sport": "空手",
     "sameAs": ["https://ameblo.jp/sanda-karate/"]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "空手の経験がまったくないのですが参加できますか？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "もちろん大歓迎です！「運動不足を解消したい」「ダイエットしたい」「汗を流したい」など、どんな動機でも構いません。経験者が丁寧に教えますので安心してお越しください。"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "まず見学だけでもいいですか？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "もちろんです。見学・体験は無料ですので、気軽に足を運んでみてください。練習の雰囲気を見てから参加を決めていただいて大丈夫です。"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "道着や防具は必要ですか？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "不要です。服装は運動できる格好であれば自由で、防具はサークルで貸し出ししています。手ぶらで来ていただいて大丈夫です。"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "毎週参加しないといけませんか？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "会費は都度払い（1回300円）なので、来られる時だけ参加していただければOKです。月会費などはありませんので、自分のペースで無理なく続けられます。"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "子供と一緒に参加できますか？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "親子での参加は年齢不問で歓迎しています。通常は18歳以上が対象ですが、保護者と一緒であればお子さんの参加も受け付けています。18歳未満のお子さんの参加費は無料です。"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "仕事で開始時間に間に合わないのですが、遅れて参加できますか？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "遅れての参加も早退も自由です。ご自分の都合に合わせてください。"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "見学・体験は事前連絡が必要ですか？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "事前連絡は不要です。ただし急な都合で休みにすることもあるので、お越しになる際はブログで休みが告知されていないかを確認してください。"
+        }
+      }
+    ]
   }
   </script>
 
@@ -607,6 +675,18 @@
       section { padding: 4rem 1.25rem; }
       .blog-inner { flex-direction: column; }
     }
+    .hero-next {
+      display: inline-block; margin-top: 1.25rem; padding: 0.55rem 1.1rem;
+      border: 1px solid rgba(255,255,255,0.25); border-radius: 999px;
+      color: rgba(255,255,255,0.9); font-size: 0.88rem; font-weight: 700;
+      background: rgba(255,255,255,0.07);
+    }
+    .hero-next-note { margin-top: 0.6rem; color: rgba(255,255,255,0.55); font-size: 0.75rem; }
+    .faq-q:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
+    }
   </style>
 </head>
 <body>
@@ -614,7 +694,7 @@
 <!-- NAV -->
 <nav>
   <a href="#top" class="nav-logo">三田<em>空手</em>サークル</a>
-  <button class="hamburger" id="hamburger" onclick="toggleMenu()" aria-label="メニュー">
+  <button class="hamburger" id="hamburger" onclick="toggleMenu()" aria-label="メニュー" aria-expanded="false" aria-controls="mobile-menu">
     <span></span><span></span><span></span>
   </button>
   <ul class="nav-links">
@@ -653,9 +733,11 @@
       <p class="hero-subtitle">三田空手サークル<br>— SANDA KARATE CIRCLE —</p>
       <p class="hero-location">📍 兵庫県三田市 富士中学 武道場</p>
       <div class="hero-cta">
-        <a href="#details" class="btn-red">参加方法を見る</a>
-        <a href="#schedule" class="btn-outline">日程・会費を確認</a>
+        <a href="#contact-form" class="btn-red">見学・体験を申し込む</a>
+        <a href="#details" class="btn-outline">参加方法を見る</a>
       </div>
+      <p class="hero-next" id="next-practice">次回練習予定：毎週土曜 19:00〜21:00</p>
+      <p class="hero-next-note">※施設の都合で休止の場合は、お知らせ欄とブログでご案内します</p>
     </div>
   </section>
 
@@ -678,17 +760,17 @@
   <div class="container">
     <div class="slideshow-wrap">
       <div class="slideshow" id="slideshow">
-        <div class="slide active"><img src="img07.webp" alt="空手練習風景7" fetchpriority="high"></div>
-        <div class="slide"><img src="img08.webp" alt="空手練習風景8" loading="lazy"></div>
-        <div class="slide"><img src="img09.webp" alt="空手練習風景9" loading="lazy"></div>
-        <div class="slide"><img src="img01.webp" alt="空手練習風景1" loading="lazy"></div>
-        <div class="slide"><img src="img02.webp" alt="空手練習風景2" loading="lazy"></div>
-        <div class="slide"><img src="img03.webp" alt="空手練習風景3" loading="lazy"></div>
-        <div class="slide"><img src="img04.webp" alt="空手練習風景4" loading="lazy"></div>
-        <div class="slide"><img src="img05.webp" alt="空手練習風景5" loading="lazy"></div>
-        <div class="slide"><img src="img06.webp" alt="空手練習風景6" loading="lazy"></div>
-        <button class="slide-prev" onclick="slideMove(-1)">&#8249;</button>
-        <button class="slide-next" onclick="slideMove(1)">&#8250;</button>
+        <div class="slide active"><img src="img07.webp" alt="空手練習風景7" width="1200" height="900" fetchpriority="high" decoding="async"></div>
+        <div class="slide"><img src="img08.webp" alt="空手練習風景8" width="1200" height="900" loading="lazy" decoding="async"></div>
+        <div class="slide"><img src="img09.webp" alt="空手練習風景9" width="1200" height="900" loading="lazy" decoding="async"></div>
+        <div class="slide"><img src="img01.webp" alt="空手練習風景1" width="1200" height="900" loading="lazy" decoding="async"></div>
+        <div class="slide"><img src="img02.webp" alt="空手練習風景2" width="1200" height="900" loading="lazy" decoding="async"></div>
+        <div class="slide"><img src="img03.webp" alt="空手練習風景3" width="1200" height="900" loading="lazy" decoding="async"></div>
+        <div class="slide"><img src="img04.webp" alt="空手練習風景4" width="1200" height="900" loading="lazy" decoding="async"></div>
+        <div class="slide"><img src="img05.webp" alt="空手練習風景5" width="1200" height="900" loading="lazy" decoding="async"></div>
+        <div class="slide"><img src="img06.webp" alt="空手練習風景6" width="1200" height="900" loading="lazy" decoding="async"></div>
+        <button class="slide-prev" onclick="slideMove(-1)" aria-label="前の写真">&#8249;</button>
+        <button class="slide-next" onclick="slideMove(1)" aria-label="次の写真">&#8250;</button>
         <div class="slide-counter"><span id="slide-cur">1</span> / 9</div>
       </div>
       <div class="slide-dots" id="slide-dots"></div>
@@ -924,6 +1006,7 @@
             <div class="access-row-note">月会費なし・見学無料</div>
           </div>
         </div>
+      </div>
     </div>
   </div>
 </section>
@@ -959,19 +1042,43 @@
     <div class="contact-form-wrap" style="padding:1.5rem;">
       <form id="contact-form-inner" action="https://formspree.io/f/mlgzvjqn" method="POST">
         <div class="cf-row">
-          <label class="cf-label">お名前<span class="req">必須</span></label>
-          <input type="text" name="name" class="cf-input" placeholder="山田 太郎" required>
+          <label class="cf-label" for="cf-name">お名前<span class="req">必須</span></label>
+          <input type="text" id="cf-name" name="name" class="cf-input" placeholder="山田 太郎" autocomplete="name" required>
         </div>
         <div class="cf-row">
-          <label class="cf-label">連絡先メールアドレス<span class="req">必須</span></label>
-          <input type="email" name="email" class="cf-input" placeholder="example@email.com" required>
+          <label class="cf-label" for="cf-email">連絡先メールアドレス<span class="req">必須</span></label>
+          <input type="email" id="cf-email" name="email" class="cf-input" placeholder="example@email.com" autocomplete="email" required>
         </div>
         <div class="cf-row">
-          <label class="cf-label">ご質問・メッセージ<span class="req">必須</span></label>
-          <textarea name="message" class="cf-textarea" placeholder="気になることや質問があればどうぞ！体験希望の日程などもお知らせください。" required></textarea>
+          <label class="cf-label" for="cf-type">お問い合わせの種類<span class="req">必須</span></label>
+          <select id="cf-type" name="お問い合わせの種類" class="cf-select" required>
+            <option value="">選択してください</option>
+            <option value="見学希望">見学希望</option>
+            <option value="体験希望">体験希望</option>
+            <option value="質問のみ">質問のみ</option>
+            <option value="その他">その他</option>
+          </select>
+        </div>
+        <div class="cf-row">
+          <label class="cf-label" for="cf-date">希望日（任意）</label>
+          <input type="date" id="cf-date" name="希望日" class="cf-input">
+        </div>
+        <div class="cf-row">
+          <label class="cf-label" for="cf-experience">空手・格闘技の経験（任意）</label>
+          <select id="cf-experience" name="経験" class="cf-select">
+            <option value="">選択してください</option>
+            <option value="未経験">未経験</option>
+            <option value="少し経験がある">少し経験がある</option>
+            <option value="経験者">経験者</option>
+            <option value="答えない">答えない</option>
+          </select>
+        </div>
+        <div class="cf-row">
+          <label class="cf-label" for="cf-message">ご質問・メッセージ（任意）</label>
+          <textarea id="cf-message" name="message" class="cf-textarea" placeholder="気になることや質問があればどうぞ！"></textarea>
         </div>
         <button type="submit" class="cf-submit">送信する 🥋</button>
-        <p class="cf-note">送信後、確認次第ご連絡いたします。</p>
+        <p class="cf-note">送信後、確認次第ご連絡いたします。いただいた情報は、お問い合わせへの返信のためにのみ使用します。</p>
       </form>
       <div class="cf-success" id="cf-success" style="display:none;">
         <div class="cf-success-icon">✅</div>
@@ -992,7 +1099,7 @@
     </div>
     <div class="faq-list">
       <div class="faq-item">
-        <div class="faq-q" onclick="toggleFaq(this)">
+        <div class="faq-q" onclick="toggleFaq(this)" tabindex="0" role="button" aria-expanded="false" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();toggleFaq(this);}">
           <span>空手の経験がまったくないのですが参加できますか？</span>
           <div class="faq-ico">+</div>
         </div>
@@ -1001,7 +1108,7 @@
         </div>
       </div>
       <div class="faq-item">
-        <div class="faq-q" onclick="toggleFaq(this)">
+        <div class="faq-q" onclick="toggleFaq(this)" tabindex="0" role="button" aria-expanded="false" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();toggleFaq(this);}">
           <span>まず見学だけでもいいですか？</span>
           <div class="faq-ico">+</div>
         </div>
@@ -1010,7 +1117,7 @@
         </div>
       </div>
       <div class="faq-item">
-        <div class="faq-q" onclick="toggleFaq(this)">
+        <div class="faq-q" onclick="toggleFaq(this)" tabindex="0" role="button" aria-expanded="false" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();toggleFaq(this);}">
           <span>道着や防具は必要ですか？</span>
           <div class="faq-ico">+</div>
         </div>
@@ -1019,7 +1126,7 @@
         </div>
       </div>
       <div class="faq-item">
-        <div class="faq-q" onclick="toggleFaq(this)">
+        <div class="faq-q" onclick="toggleFaq(this)" tabindex="0" role="button" aria-expanded="false" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();toggleFaq(this);}">
           <span>毎週参加しないといけませんか？</span>
           <div class="faq-ico">+</div>
         </div>
@@ -1028,7 +1135,7 @@
         </div>
       </div>
       <div class="faq-item">
-        <div class="faq-q" onclick="toggleFaq(this)">
+        <div class="faq-q" onclick="toggleFaq(this)" tabindex="0" role="button" aria-expanded="false" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();toggleFaq(this);}">
           <span>子供と一緒に参加できますか？</span>
           <div class="faq-ico">+</div>
         </div>
@@ -1037,7 +1144,7 @@
         </div>
       </div>
       <div class="faq-item">
-        <div class="faq-q" onclick="toggleFaq(this)">
+        <div class="faq-q" onclick="toggleFaq(this)" tabindex="0" role="button" aria-expanded="false" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();toggleFaq(this);}">
           <span>仕事で開始時間に間に合わないのですが、遅れて参加できますか？</span>
           <div class="faq-ico">+</div>
         </div>
@@ -1046,7 +1153,7 @@
         </div>
       </div>
       <div class="faq-item">
-        <div class="faq-q" onclick="toggleFaq(this)">
+        <div class="faq-q" onclick="toggleFaq(this)" tabindex="0" role="button" aria-expanded="false" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();toggleFaq(this);}">
           <span>見学・体験は事前連絡が必要ですか？</span>
           <div class="faq-ico">+</div>
         </div>
@@ -1098,6 +1205,7 @@
     for (let i = 0; i < totalSlides; i++) {
       const d = document.createElement('button');
       d.className = 'dot' + (i === 0 ? ' active' : '');
+      d.setAttribute('aria-label', (i + 1) + '枚目の写真を表示');
       d.onclick = () => goToSlide(i);
       dotsEl.appendChild(d);
     }
@@ -1142,6 +1250,8 @@
 
   // キーボード操作
   document.addEventListener('keydown', e => {
+    const tag = (e.target && e.target.tagName) || '';
+    if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT' || e.target.isContentEditable) return;
     if (e.key === 'ArrowRight') slideMove(1);
     if (e.key === 'ArrowLeft') slideMove(-1);
   });
@@ -1192,8 +1302,10 @@
     const menu = document.getElementById('mobile-menu');
     btn.classList.toggle('open');
     menu.classList.toggle('open');
+    btn.setAttribute('aria-expanded', menu.classList.contains('open') ? 'true' : 'false');
   }
   function closeMenu() {
+    document.getElementById('hamburger').setAttribute('aria-expanded', 'false');
     document.getElementById('hamburger').classList.remove('open');
     document.getElementById('mobile-menu').classList.remove('open');
   }
@@ -1281,10 +1393,12 @@ function loadBlogPosts(posts) {
     const isOpen = item.classList.contains('open');
     document.querySelectorAll('.faq-item').forEach(i => {
       i.classList.remove('open');
+      i.querySelector('.faq-q').setAttribute('aria-expanded', 'false');
       i.querySelector('.faq-a').style.maxHeight = '0';
     });
     if (!isOpen) {
       item.classList.add('open');
+      el.setAttribute('aria-expanded', 'true');
       answer.style.maxHeight = answer.scrollHeight + 'px';
     }
   }
@@ -1297,6 +1411,19 @@ function loadBlogPosts(posts) {
       }
     });
   }, { threshold: 0.1 });
+  // 次回練習日（毎週土曜19:00〜21:00）を自動表示
+  (function() {
+    var el = document.getElementById('next-practice');
+    if (!el) return;
+    var now = new Date();
+    var next = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+    var add = (6 - next.getDay() + 7) % 7; // 次の土曜まで
+    if (add === 0 && now.getHours() >= 21) add = 7; // 土曜21時以降は来週
+    next.setDate(next.getDate() + add);
+    var label = add === 0 ? '本日' : '次回練習予定';
+    el.textContent = label + '：' + (next.getMonth() + 1) + '月' + next.getDate() + '日（土）19:00〜21:00';
+  })();
+
   document.querySelectorAll('.detail-card, .faq-item, .av-card, .access-row').forEach(el => {
     el.style.opacity = '0';
     el.style.transform = 'translateY(16px)';
