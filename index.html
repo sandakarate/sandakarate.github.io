@@ -839,6 +839,7 @@
           少人数のアットホームな雰囲気で、自分のペースで無理なく続けられます。
           難波空手サークルとの合同練習など、仲間の輪も広がっています。
         </p>
+        <p style="margin-top:1rem"><a href="https://ameblo.jp/sanda-karate/entry-12988806858.html" target="_blank" rel="noopener" style="color:var(--red); font-weight:700;">→ 三田空手サークルってどんなとこ？</a></p>
         <p class="desc" style="margin-top:1rem">
           現在、三田市のほか<strong>神戸市北区・三木市・宝塚市・猪名川町・高槻市</strong>からも
           参加者が来ています。西宮市・川西市近辺の方も大歓迎です。駐車場もありますのでお気軽にどうぞ。
@@ -1482,21 +1483,30 @@ function loadBlogPosts(posts) {
     var add = (6 - next.getDay() + 7) % 7; // 次の土曜まで
     if (add === 0 && now.getHours() >= 21) add = 7; // 土曜21時以降は来週
     next.setDate(next.getDate() + add);
-    // 年末年始など、練習がお休みの土曜日は飛ばす
-    var skipDates = ['2027-01-02'];
+    // 練習がお休みの土曜日（お知らせシートの内容を反映）
+    // note: 次回練習の下に表示する案内文 / until: その案内を表示する期限
+    var holidays = {
+      '2027-01-02': { note: '※12月26日が年内最後の練習です。1月2日はお休みで、年始は1月9日からです', until: new Date(2027, 0, 9, 21) },
+    };
     function dateKey(d) {
       return d.getFullYear() + '-' + ('0' + (d.getMonth() + 1)).slice(-2) + '-' + ('0' + d.getDate()).slice(-2);
     }
-    while (skipDates.indexOf(dateKey(next)) !== -1) {
+    var skipped = [];
+    while (holidays[dateKey(next)]) {
+      skipped.push(holidays[dateKey(next)]);
       next.setDate(next.getDate() + 7);
       add += 7;
     }
     var label = add === 0 ? '本日' : '次回練習予定';
     el.textContent = label + '：' + (next.getMonth() + 1) + '月' + next.getDate() + '日（土）19:00〜21:00';
-    // 年末年始の案内（1月9日の練習終了まで表示）
+    // 休みの案内（次の土曜が休みの週だけ表示。年始の案内は期限まで表示）
     var note = document.getElementById('next-practice-note');
-    if (note && now < new Date(2027, 0, 9, 21)) {
-      note.textContent = '※12月26日が年内最後の練習です。1月2日はお休みで、年始は1月9日からです';
+    if (note) {
+      if (skipped.length > 0) {
+        note.textContent = skipped[0].note;
+      } else if (now < holidays['2027-01-02'].until) {
+        note.textContent = holidays['2027-01-02'].note;
+      }
     }
   })();
 
